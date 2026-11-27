@@ -1,0 +1,1 @@
+# su7iabmo-posts
